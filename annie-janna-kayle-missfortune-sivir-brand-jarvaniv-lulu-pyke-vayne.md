@@ -1,5 +1,5 @@
-Blue team: Annie, Janna, Kayle, Miss Fortune, Sivir
-Red team: Brand, Jarvan IV, Lulu, Pyke, Vayne
+* Blue team: Annie, Janna, Kayle, Miss Fortune, Sivir
+* Red team: Brand, Jarvan IV, Lulu, Pyke, Vayne
 
 # Overview
 
@@ -11,7 +11,7 @@ Red has great fight forcing abilities with J4's EQRPWA combo, Pyke's Q and Pyke 
 
 Blue has great poking abilities with MF's P and Q, Janna's Q, W and E, Sivir's Q, and Kayle's post-6 A. In contrast, Red mainly has Brand's W and Lulu's Q.
 
-# Early game (1 to 5)
+# Early game (levels 1 to 5)
 
 Blue will want to press their poking advantage, whittling down the enemy health and hopefully get a tower or two. Janna Q and Sivir Q should be easy and safe ways to chunk down the enemy health. MF can look for Q opportunities off of minions to hit out-of-range champions. Annie can try to coordinate with Janna to chain stun with her Q after Janna's tornado knocks up a target, for the rest of the team to follow up on and get a kill, but otherwise should play relatively passively: She should be casting E whenever it goes off cooldown (ideally on an ally that's going in to poke, but on herself if necessarily to continuously be casting it) until her passive is ready, at which point she should just sit on her passive looking for opportunities to us Q or W on an enemy to secure a kill. If Annie wastes her passive on a minion, or worse runs low on mana, this is the opening red needs to be able to punish blue during the early phases. Kayle should generally hang back during the early phase; she can occasionally participate with E, but it has a long cooldown. W tends to heal so little as to be barely worth it, and Q has a surprisingly short range. That said, Kayle should definitely "steal" an assist with W whenever she can to keep up with the gold.
 
